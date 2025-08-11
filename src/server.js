@@ -34,6 +34,7 @@ const PORT = process.env.PORT || 3000;
 async function start() {
   try {
     await sequelize.authenticate();
+    console.log("database is connected");
     await sequelize.sync();
     app.listen(PORT, () => {
       console.log(`Server running on port ${PORT}`);
